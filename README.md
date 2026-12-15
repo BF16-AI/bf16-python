@@ -22,7 +22,7 @@ print(f"Balance: ${me['balance']['available_usd']:.4f} ({me['tier']['name']})")
 # Run a 1M-context chat completion
 res = client.chat(
     [{"role": "user", "content": "Give 3 practical tips for prompt-cache hit rates in coding agents."}],
-    model=bf16ai.MODEL_DEEPSEEK_V41_FLASH_FAST,
+    model=bf16ai.MODEL_DEEPSEEK_V41_FLASH,
 )
 print(res["choices"][0]["message"]["content"])
 ```

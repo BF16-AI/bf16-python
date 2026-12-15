@@ -14,7 +14,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Any, Dict, Iterator, List, Optional
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DEFAULT_BASE_URL = "https://api.bf16.ai/v1"
 ANTHROPIC_BASE_URL = "https://api.bf16.ai"
@@ -22,7 +22,10 @@ ANTHROPIC_BASE_URL = "https://api.bf16.ai"
 MODEL_GLM_53 = "zai-org/glm-5.3-uncensored"
 MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
 MODEL_DEEPSEEK_V41_FLASH = "deepseek/deepseek-v4.1-flash-uncensored"
+MODEL_DEEPSEEK_V41_FLASH_1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 MODEL_DEEPSEEK_V41_FLASH_FAST = "deepseek/deepseek-v4.1-flash-uncensored-fast"
+MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored"
 MODEL_KIMI_K31_PRO = "moonshotai/kimi-k3.1-pro-uncensored"
 MODEL_AUTO = "bf16/auto"
 
@@ -98,7 +101,7 @@ class Client:
         self,
         messages: List[Dict[str, Any]],
         *,
-        model: str = MODEL_DEEPSEEK_V41_FLASH_FAST,
+        model: str = MODEL_DEEPSEEK_V41_FLASH,
         max_tokens: Optional[int] = None,
         temperature: Optional[float] = None,
         **extra: Any,
@@ -120,7 +123,7 @@ class Client:
         self,
         messages: List[Dict[str, Any]],
         *,
-        model: str = MODEL_DEEPSEEK_V41_FLASH_FAST,
+        model: str = MODEL_DEEPSEEK_V41_FLASH,
         max_tokens: Optional[int] = None,
         temperature: Optional[float] = None,
         **extra: Any,
