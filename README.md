@@ -19,12 +19,15 @@ client = bf16ai.Client()  # Reads BF16_API_KEY from env
 me = client.me()
 print(f"Balance: ${me['balance']['available_usd']:.4f} ({me['tier']['name']})")
 
-# Run a 1M-context chat completion
+# Run a 1M-context chat completion (omitting model resolves live flagship from /v1/cli-manifest.json)
 res = client.chat(
     [{"role": "user", "content": "Give 3 practical tips for prompt-cache hit rates in coding agents."}],
-    model=bf16ai.MODEL_DEEPSEEK_V41_FLASH,
 )
 print(res["choices"][0]["message"]["content"])
+
+# Inspect live defaults, aliases, models, pricing, and client snippets
+manifest = client.cli_manifest()
+print("Current flagship:", manifest["defaults"]["flagship"] if manifest else bf16ai.MODEL_DEEPSEEK_V41_FLASH)
 ```
 
 ## Streaming
