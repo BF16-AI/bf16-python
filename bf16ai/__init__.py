@@ -28,7 +28,9 @@ MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
 MODEL_DEEPSEEK_V41_FLASH = "deepseek/deepseek-v4.1-flash-uncensored"
 MODEL_DEEPSEEK_V41_FLASH_1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 MODEL_DEEPSEEK_V41_FLASH_FAST = "deepseek/deepseek-v4.1-flash-uncensored-fast"
-MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+MODEL_DEEPSEEK_V41_FLASH_1214_FAST = "deepseek/deepseek-v4.1-flash-1214-uncensored-fast"
+# Deprecated alias: seamlessly routed to DeepSeek V4.1 Flash 1214 on the gateway.
+MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "deepseek/deepseek-v4.1-flash-uncensored"
 MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored"
 MODEL_KIMI_K31_PRO = "moonshotai/kimi-k3.1-pro-uncensored"
 MODEL_AUTO = "bf16/auto"
@@ -39,8 +41,9 @@ DEFAULT_ALIASES: Dict[str, str] = {
     "1214": MODEL_DEEPSEEK_V41_FLASH,
     "deepseek": MODEL_DEEPSEEK_V41_FLASH,
     "fast": MODEL_DEEPSEEK_V41_FLASH_FAST,
-    "1017": MODEL_DEEPSEEK_V41_FLASH_1017_EXL3,
-    "exl3": MODEL_DEEPSEEK_V41_FLASH_1017_EXL3,
+    "1214-fast": MODEL_DEEPSEEK_V41_FLASH_FAST,
+    "1017": MODEL_DEEPSEEK_V41_FLASH,
+    "exl3": MODEL_DEEPSEEK_V41_FLASH,
     "kimi": MODEL_KIMI_K31_PRO,
     "qwen": MODEL_QWEN4_35B,
     "qwen4": MODEL_QWEN4_35B,
@@ -295,6 +298,7 @@ __all__ = [
     "MODEL_DEEPSEEK_V41_FLASH",
     "MODEL_DEEPSEEK_V41_FLASH_1017_EXL3",
     "MODEL_DEEPSEEK_V41_FLASH_1214",
+    "MODEL_DEEPSEEK_V41_FLASH_1214_FAST",
     "MODEL_DEEPSEEK_V41_FLASH_FAST",
     "MODEL_GLM_53",
     "MODEL_GLM_53_FLASH",
