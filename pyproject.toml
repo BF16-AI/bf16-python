@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bf16ai"
-version = "0.2.0"
+version = "0.2.1"
 description = "Official zero-dependency Python SDK for bf16.ai — uncensored 1M-context LLM inference API with prompt caching and strict Zero Data Retention."
 readme = "README.md"
 license = { text = "MIT" }

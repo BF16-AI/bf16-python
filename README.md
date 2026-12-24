@@ -1,6 +1,6 @@
 # `bf16ai` — Official Python SDK for [bf16.ai](https://bf16.ai)
 
-Zero-dependency Python SDK (`>=3.9`) for **[bf16.ai](https://bf16.ai)** — uncensored 1M-context open-weight LLM inference API (DeepSeek V4.1 Flash, GLM-5.3, GLM-5.3 Flash, Kimi K3.1 Pro) with automatic prompt caching and strict Zero Data Retention (ZDR).
+Zero-dependency Python SDK (`>=3.9`) for **[bf16.ai](https://bf16.ai)** — uncensored 1M-context open-weight LLM inference API (DeepSeek V4.1 Flash, GLM-5.3, GLM-5.3 Flash, GLM-5.4, Kimi K3.1 Pro) with automatic prompt caching and strict Zero Data Retention (ZDR).
 
 ## Install
 
