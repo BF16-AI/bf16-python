@@ -1,8 +1,8 @@
 """Official zero-dependency Python SDK for bf16.ai (https://bf16.ai).
 
 Uncensored 1M-context open-weight LLM inference API (DeepSeek V4.1 Flash,
-Qwen4 35B-A3B, GLM-5.3, GLM-5.3 Flash, Kimi K3.1 Pro) with automatic prompt
-caching, strict Zero Data Retention (ZDR), and server-driven manifest discovery
+Qwen4 35B-A3B, GLM-5.3, GLM-5.3 Flash, GLM-5.4, Kimi K3.1 Pro) with automatic
+prompt caching, strict Zero Data Retention (ZDR), and server-driven manifest discovery
 via ``GET /v1/cli-manifest.json``.
 """
 
@@ -16,7 +16,7 @@ import urllib.request
 from dataclasses import dataclass, field
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 DEFAULT_BASE_URL = "https://api.bf16.ai/v1"
 ANTHROPIC_BASE_URL = "https://api.bf16.ai"
@@ -25,6 +25,8 @@ MANIFEST_CACHE_TTL = 300.0
 
 MODEL_GLM_53 = "zai-org/glm-5.3-uncensored"
 MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
+# Text and image input; slower output than GLM-5.3.
+MODEL_GLM_54 = "zai-org/glm-5.4-uncensored"
 MODEL_DEEPSEEK_V41_FLASH = "deepseek/deepseek-v4.1-flash-uncensored"
 MODEL_DEEPSEEK_V41_FLASH_1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
 MODEL_DEEPSEEK_V41_FLASH_FAST = "deepseek/deepseek-v4.1-flash-uncensored-fast"
@@ -302,6 +304,7 @@ __all__ = [
     "MODEL_DEEPSEEK_V41_FLASH_FAST",
     "MODEL_GLM_53",
     "MODEL_GLM_53_FLASH",
+    "MODEL_GLM_54",
     "MODEL_KIMI_K31_PRO",
     "MODEL_QWEN4_35B",
     "__version__",
