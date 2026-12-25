@@ -16,7 +16,7 @@ import urllib.request
 from dataclasses import dataclass, field
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 
 DEFAULT_BASE_URL = "https://api.bf16.ai/v1"
 ANTHROPIC_BASE_URL = "https://api.bf16.ai"
